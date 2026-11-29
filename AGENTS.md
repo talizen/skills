@@ -1,5 +1,10 @@
 # AGENTS.md — how the Talizen / Creght skills relate
 
+`skills/talizen-motion/` is a separate skill for standalone Motion template
+customization and effect integration. It is not a platform-skill variant and
+does not participate in the three-way synchronization below. Its installation
+guide is `docs/install-motion.md`; keep its public package free of Pro source.
+
 There are **three sibling agent-skills** for the same platform. They share most
 guidance but target different audiences and must be kept consistent. Read this
 before editing any skill file.

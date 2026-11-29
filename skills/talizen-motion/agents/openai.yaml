@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talizen Motion"
+  short_description: "Adapt Motion templates and integrate animated effects"
+  default_prompt: "Use $talizen-motion to choose a template and adapt it to my brand, or integrate its effect into my existing website."
