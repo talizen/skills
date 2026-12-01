@@ -1,6 +1,10 @@
 ---
-name: talizen
+name: talizen-system
 mandatory: true
+# In-platform agent only. Hidden from `npx skills add` (installable only with
+# INSTALL_INTERNAL_SKILLS=1) so external users get skills/talizen instead.
+metadata:
+  internal: true
 description: >
   MANDATORY platform baseline for ALL website work in Talizen/Creght — read and follow
   BEFORE creating or editing any project file. Sites are built as Talizen React apps

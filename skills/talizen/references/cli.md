@@ -42,7 +42,16 @@ talizen publish --site_id=<project_id>/<site_id>
 ```
 
 `projects` lists available projects and sites. `project create` creates a new
-project and prints the created project ID. The CLI also accepts
+project and prints its ID, the `<project_id>/<site_id>` to pass as `--site_id`,
+and the Web editor link:
+
+```text
+Created project <project_id>	My Project
+Site: <project_id>/<site_id>
+Editor: https://talizen.com/editor/project/<project_id>/site/<site_id>
+```
+
+ The CLI also accepts
 `projects create --name="My Project"` for compatibility.
 
 Project creation can copy from an existing project or template when the backend
@@ -78,7 +87,9 @@ talizen publish --site_id=<project_id>/<site_id>
 talizen publish --site_id=<project_id>/<site_id> --note=<note>
 ```
 
-Run `talizen publish --help` if you need to confirm current publish flags.
+On success it prints the live URLs, e.g. `Live: https://<site_id>.site.talizen.com`
+plus any bound custom domains. Run `talizen publish --help` if you need to
+confirm current publish flags.
 
 ## Platform Data
 

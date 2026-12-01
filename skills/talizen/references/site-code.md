@@ -14,7 +14,7 @@ Both route roots (`/pages` and `/page`) and component roots (`/components` and
 - `/pages/About.tsx` -> `/about`
 
 For non-`Index` pages, do not guess kebab-case routes. Prefer the lowercase
-canonical path from lint/platform validation, such as
+canonical path from platform validation (`talizen preview`), such as
 `/pages/BlockElementsPage.tsx` -> `/blockelementspage`.
 
 Do not create `*.canvas.tsx` files by hand. For localized routing, read
@@ -122,5 +122,6 @@ return `redirect` from `getServerSideProps`.
 
 ## Package Types
 
-Use `fetch_module_types(specifier)` only when exact signatures are unknown, the
-user asks to verify an API, or validation reports a mismatch.
+Follow the APIs documented in this skill. Look up exact type signatures (for
+example the `talizen` package's published `.d.ts` on npm) only when they are
+unknown, the user asks to verify an API, or `talizen preview` reports a mismatch.

@@ -20,6 +20,11 @@ before editing any skill file.
 - **Creght integrates Talizen's capabilities**, and Talizen is also operated as
   an independent platform. Creght and Talizen therefore share the same code
   model and SDK — the only differences are the platform name and branding.
+- **Keep `talizen-system`'s frontmatter `name: talizen-system` and
+  `metadata.internal: true`.** `npx skills add talizen/skills --skill talizen`
+  matches by frontmatter name, so if it were also named `talizen` external users
+  would get the in-platform version. The platform loads it by its directory
+  path (`update_from_git/talizen-system`), not by this name.
 - **`talizen-system` is the source of truth.** It is the newest and most
   complete. The two external skills are downstream and are kept in sync with its
   *audience-neutral* content.
