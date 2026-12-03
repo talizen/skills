@@ -31,7 +31,7 @@ The CLI's `--force` deletes the target directory before writing. Use a new/empty
 
 - Download into a separate staging directory; copy only the recipe's dependency set into the target project. Adjust imports to its conventions.
 - Keep React/browser effects on the client in an SSR app. Do not transplant Vite-only `import.meta.glob` loaders into another framework; supply the component's data through the host's existing loader.
-- Reconcile dependencies against the host package.json. Lattice needs Three.js; Stillwater and Sphere do not. Preserve the known working library version unless compatibility requires a change.
+- Reconcile dependencies against the host package.json. Some templates need Three.js or other WebGL libraries; Sphere does not. Preserve the known working library version unless compatibility requires a change.
 - Templates use Tailwind v4. Ensure the host scans imported source and defines the required theme tokens, or translate those classes to scoped CSS. Avoid replacing the host Tailwind configuration or injecting template-wide html/body rules.
 - Distinguish viewport backgrounds from embedded sections. Give effects explicit size and stacking; do not let them intercept buttons or cover the rest of the host page. Replace viewport-relative pointer coordinates with container-relative coordinates when embedding.
 - Keep requestAnimationFrame cancellation, listener/observer teardown and graphics disposal. Preserve existing pixel-ratio limits. On low-end/mobile devices, reduce quality based on observed performance and compare appearance before/after.

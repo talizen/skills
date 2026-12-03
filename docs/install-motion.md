@@ -4,7 +4,7 @@ Give this page's URL to your AI coding agent and ask it to install the skill.
 
 The source is the public repository `https://github.com/talizen/skills`, directory
 `skills/talizen-motion`. The skill consists of `SKILL.md`, `agents/openai.yaml`
-and four documents under `references/`. No template purchase, account sign-in
+and three documents under `references/`. No template purchase, account sign-in
 or website deployment is part of installation.
 
 ## Instructions for the installing agent
@@ -18,7 +18,7 @@ or website deployment is part of installation.
 3. Default to user-level installation as shown below, unless the user requested
    project-only installation (omit `-g` for that). Inspect an existing
    `talizen-motion` installation before replacing local changes.
-4. Verify that the installed skill contains `SKILL.md` and all four referenced
+4. Verify that the installed skill contains `SKILL.md` and all three referenced
    Markdown files. Report the installation location and how to invoke the skill.
    If it is not visible in the current session, start a new agent session or use
    the client's skill reload action.
@@ -80,6 +80,16 @@ The skill will inspect the target project, acquire source when needed, and follo
 the selected template's recipe. Free/Pro template access is separate from skill
 installation. Source downloads may require the user to authenticate through the
 existing `@talizen/templates` CLI.
+
+## Technique skills
+
+Single techniques taken apart from Motion sites (pool caustics, scroll-driven
+scenes and more) are separate skills in `https://github.com/talizen/motion-skills`.
+Install them only when the user asks:
+
+```bash
+npx --yes skills add talizen/motion-skills -g -y
+```
 
 ## Update
 

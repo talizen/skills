@@ -4,6 +4,9 @@
 customization and effect integration. It is not a platform-skill variant and
 does not participate in the three-way synchronization below. Its installation
 guide is `docs/install-motion.md`; keep its public package free of Pro source.
+It holds the catalog and free-template recipes (Sphere) only. Single techniques
+belong in the separate public repository talizen/motion-skills; recipes for Pro
+templates ship inside each template's own source, not here.
 
 There are **three sibling agent-skills** for the same platform. They share most
 guidance but target different audiences and must be kept consistent. Read this

@@ -1,6 +1,6 @@
 ---
 name: talizen-motion
-description: Build and customize websites from Talizen Motion templates, or integrate their particle, water-caustics and spherical-gallery effects into existing projects. Use for Motion template selection, brand/content changes and effect extraction; includes detailed recipes for Lattice, Stillwater and Sphere.
+description: Build and customize websites from Talizen Motion templates, or integrate their 3D, particle and gallery effects into existing projects. Use for Motion template selection, brand/content changes and effect extraction. Includes the template catalog and a detailed recipe for the Sphere portfolio; single techniques live in talizen/motion-skills.
 ---
 
 # Talizen Motion
@@ -9,15 +9,23 @@ Turn a Motion template into a working branded website, or reuse its actual effec
 
 ## Choose the scope and template
 
-Infer full-site customization versus effect integration from the request. Inspect the target project's instructions, framework and existing changes before editing. Honor a named template. When the choice is open, use this shortlist and explain the fit in one sentence:
+Infer full-site customization versus effect integration from the request. Inspect the target project's instructions, framework and existing changes before editing. Honor a named template. When the choice is open, pick from the [catalog](references/catalog.md) and explain the fit in one sentence. Prefer Free templates unless the user owns Pro access or asks for a Pro template.
+
+Detailed recipe:
 
 | Template | Best fit | Effect and source access | Recipe |
 |---|---|---|---|
-| Lattice | Dark AI, infrastructure or product landing page | Three.js particle morph; Pro | [Lattice](references/lattice.md) |
-| Stillwater | Boutique hotel, retreat, pool or hospitality site | Raw WebGL water caustics; Pro | [Stillwater](references/stillwater.md) |
 | Sphere | Photographer, designer or illustrator portfolio | React + DOM projected gallery; MIT | [Sphere](references/sphere.md) |
 
-These are the first three documented templates, not the entire live catalog. For another Motion template, list current availability and inspect its downloaded source rather than applying these recipes by analogy. Preview links are in each recipe.
+For any other template, list current availability and inspect its downloaded source rather than applying the Sphere recipe by analogy.
+
+## Single techniques
+
+When the user wants one effect rather than a template (live water behind a page, a scroll-driven scene, oversized words that switch the background), use or suggest the technique skills in `https://github.com/talizen/motion-skills`. Each is taken apart from a Motion site, with a small runnable demo. Install one with:
+
+```bash
+npx --yes skills add talizen/motion-skills --skill <name> -g -y
+```
 
 Read [source and integration workflow](references/workflow.md), then only the selected recipe. File maps describe standalone exports inspected on 2026-11-28; verify paths and interfaces against the downloaded version.
 

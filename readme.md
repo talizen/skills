@@ -9,7 +9,7 @@ The skills in this repository let coding agents such as Claude Code and Codex wo
 | Skill | What it does |
 | --- | --- |
 | [talizen](skills/talizen/SKILL.md) | Create, pull, edit, preview and publish Talizen platform sites. |
-| [talizen-motion](skills/talizen-motion/SKILL.md) | Customize Motion templates or integrate their effects into existing projects. Includes Lattice particles, Stillwater water caustics and the Sphere portfolio gallery. |
+| [talizen-motion](skills/talizen-motion/SKILL.md) | Customize Motion templates or integrate their effects into existing projects. Includes the template catalog and the Sphere portfolio recipe. Single techniques (pool caustics, scroll scenes…) are in [talizen/motion-skills](https://github.com/talizen/motion-skills). |
 
 ## Install Talizen Motion with your AI agent
 
@@ -32,14 +32,14 @@ To explicitly target one agent, add `-a codex`, `-a claude-code` or `-a cursor`.
 After installation, try:
 
 ```text
-Use talizen-motion to adapt Stillwater into a website for my boutique hotel.
+Use talizen-motion to adapt Sphere into my photography portfolio.
 ```
 
 ```text
-Use talizen-motion to add Lattice's particle background to my existing React homepage.
+Use talizen-motion to add Sphere's spinning work gallery to my existing React homepage.
 ```
 
-The skill contains instructions and integration recipes. It does not include template source: Sphere is MIT; Lattice and Stillwater require the appropriate source-code entitlement. Installing the skill does not sign in, buy a template or deploy a website.
+The skill contains instructions and integration recipes. It does not include template source: free templates such as Sphere need only a free account; Pro templates require the appropriate source-code entitlement. Installing the skill does not sign in, buy a template or deploy a website.
 
 **Links:** [Website](https://www.talizen.com) · [Pricing](https://www.talizen.com/pricing) · [Help Center](https://www.talizen.com/docs/start) · [Talizen Skill guide](https://www.talizen.com/docs/talizen-skill) · [API for AI agents](https://www.talizen.com/api)
 
