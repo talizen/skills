@@ -83,14 +83,14 @@ talizen upload --site_id=<project_id>/<site_id> --file=./public/hero.jpg --json
 2. **Third-party packages (`importMap`)**: `react`, `react-dom`, and `talizen`
    are provided by the platform — do not add them. Add every other imported
    package from `package.json` to `talizen.config.ts` under `importMap.imports`
-   with `?external=react` for React libraries:
+   with an explicit pinned version and `?external=react` for React libraries:
 
 ```ts
 export default {
   importMap: {
     imports: {
-      "lucide-react": "https://esm.sh/lucide-react?external=react",
-      "framer-motion": "https://esm.sh/framer-motion?external=react",
+      "lucide-react": "https://esm.sh/lucide-react@0.511.0?external=react",
+      "framer-motion": "https://esm.sh/framer-motion@12.12.1?external=react",
     },
   },
 }

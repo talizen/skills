@@ -13,8 +13,8 @@ in components.
 export default {
   importMap: {
     imports: {
-      "embla-carousel-react": "https://esm.sh/embla-carousel-react?external=react",
-      "embla-carousel-autoplay": "https://esm.sh/embla-carousel-autoplay?external=react",
+      "embla-carousel-react": "https://esm.sh/embla-carousel-react@8.6.0?external=react",
+      "embla-carousel-autoplay": "https://esm.sh/embla-carousel-autoplay@8.6.0?external=react",
     },
   },
 }

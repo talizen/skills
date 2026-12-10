@@ -65,10 +65,6 @@ The editor supports `string`, `number`, `boolean`, and arrays of those primitive
 types; literal unions become option controls, and string props named `color` or
 `colors` become color controls.
 
-For registry components, configure `components.json`, then use
-`shadcn_search_items`, `shadcn_list_items`, and `shadcn_install_item`. Common
-registries: `@spell`, `@fancy`, `@react-bits`, `@talizen-sections`.
-
 ## Local Imports
 
 Use relative imports for local files: `../lib/utils`, `../../lib/utils`, or
@@ -81,13 +77,14 @@ Package/platform imports keep normal specifiers, such as `react`,
 
 The platform provides common packages such as `react`, `react-dom`, and
 `talizen`; do not add them manually. Add third-party dependencies in
-`talizen.config.ts` `importMap.imports`.
+`talizen.config.ts` `importMap.imports` and pin explicit versions instead of
+using unversioned CDN URLs:
 
 ```ts
 export default {
   importMap: {
     imports: {
-      "lucide-react": "https://esm.sh/lucide-react",
+      "lucide-react": "https://esm.sh/lucide-react@0.511.0?external=react",
     },
   },
 }
