@@ -4,12 +4,36 @@
 
 [Talizen](https://www.talizen.com) lets you build a website with AI or from a Figma design, edit it visually, and publish it — or export the React + Tailwind source and host it anywhere. Sites come with a built-in CMS, forms and backend (database, server functions, user sign-in, Stripe payments). Pricing: free plan, or Pro at $12/month for custom domains on up to 3 sites.
 
-The skills in this repository let coding agents such as Claude Code and Codex work on Talizen sites and customize Motion templates from your own editor.
+The skills in this repository let coding agents such as Claude Code, Codex and Cursor deploy existing local websites to Talizen, build new sites from scratch, and customize Motion templates from your own editor.
 
 | Skill | What it does |
 | --- | --- |
-| [talizen](skills/talizen/SKILL.md) | Create, pull, edit, preview and publish Talizen platform sites. |
+| [talizen](skills/talizen/SKILL.md) | Deploy existing local websites (Vite, React, Next.js, HTML) to Talizen, or create, pull, edit, preview and publish Talizen sites via CLI. |
 | [talizen-motion](skills/talizen-motion/SKILL.md) | Customize Motion templates or integrate their effects into existing projects. Includes the template catalog and the Sphere portfolio recipe. Single techniques (pool caustics, scroll scenes…) are in [talizen/motion-skills](https://github.com/talizen/motion-skills). |
+
+## Deploy a local website with your AI agent
+
+Already built a site locally with Claude Code, Cursor or Codex? Paste this into your coding agent inside the project folder:
+
+```text
+Deploy this local website to Talizen.
+1. Install the Talizen CLI (npm install -g talizen-cli) and the talizen skill (npx --yes skills add talizen/skills --skill talizen -g -y).
+2. Run `talizen login` and wait until I finish signing in in the browser.
+3. Create a Talizen project (`talizen project create`) and adapt my existing pages, styles, imports and local assets to Talizen's React + Tailwind format (upload local images with `talizen upload`).
+4. Push the code (`talizen push`), publish the site (`talizen publish`), then give me the live URL and the editor URL.
+```
+
+Or to build and publish a new site from scratch:
+
+```text
+Build and publish a website for me on Talizen.
+1. Install the Talizen CLI (npm install -g talizen-cli) and the talizen skill (npx --yes skills add talizen/skills --skill talizen -g -y).
+2. Run `talizen login` and wait until I finish signing in in the browser.
+3. Create a new project and build: <describe your site>.
+4. Push the code, publish the site, then give me the live URL and the editor URL.
+```
+
+See the [AI Agents guide](https://www.talizen.com/ai-agents) for the full workflow.
 
 ## Install Talizen Motion with your AI agent
 

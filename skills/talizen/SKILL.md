@@ -1,8 +1,9 @@
 ---
 name: talizen
 description: >
-  Use when working with Talizen sites or the Talizen CLI, including pulling site
-  code locally, pushing local changes, running watch-mode sync, writing
+  Use when working with Talizen sites or the Talizen CLI, including deploying an
+  existing local website (Vite, React, Next.js, or HTML) to Talizen, pulling
+  site code locally, pushing local changes, running watch-mode sync, writing
   Talizen-compatible React page/component code, CMS and form integration,
   routing, styling, metadata, previewing, publishing, or debugging
   local-to-platform workflows.
@@ -68,6 +69,9 @@ available; use them if exposed, otherwise inspect files and use the CLI.
 
 ## Reference Routing
 
+- `references/deploy-existing-site.md`: convert and publish an existing local
+  Vite, React, Next.js, or HTML website to Talizen (staging dir, asset upload,
+  route/importMap conversion, SSR guards, publish).
 - `references/cli.md`: CLI install/use, endpoint defaults, platform data,
   publish, and asset upload.
 - `references/site-code.md`: routes, pages/components, SSR, imports, import
