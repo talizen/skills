@@ -43,6 +43,12 @@ Rules:
 6. Treat CMS fields as optional and skip entries that cannot produce a valid
    URL.
 7. Keep sitemap data serializable; do not return React elements or page props.
+8. Leave out `alternates` for language versions this site serves. Talizen
+   already writes hreflang links into every page's `<head>` from the i18n config,
+   `i18n.domains` included, so repeating them here adds nothing and can
+   contradict them; they also make browsers show the sitemap as run-on text
+   instead of the XML tree. Write `alternates` only for language versions served
+   by a different site.
 
 ## CMS Pages
 
