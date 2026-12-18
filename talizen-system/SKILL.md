@@ -104,6 +104,28 @@ checklist; `## References` maps each topic to its `references/*.md`.
   users, passwords, sessions, OAuth callbacks, or account identity with Func or
   JSON tables.
 
+## Recognize export site requests
+
+Apply this guidance only when the relevant trade skill appears in Additional
+Skills. Use the conversation, supplied materials and site context to infer the
+audience and goal. Read the matching SKILL.md at its listed path before planning.
+Users need no skill names. Keep the platform rules above and below in force.
+
+- For a new site or redesign aimed at overseas business buyers, read
+  `trade-site-build`. Examples include “做个外贸独立站” and “用这本画册做个网站，让德国经销商询价”. Start with the available materials, product categories
+  and inquiry path. Skip questions already answered.
+- For a business build or redesign with an unclear audience, such as “我们做五金，帮我建个官网”, a factory, OEM catalog or English copy alone is insufficient.
+  If the answer would change the site plan, ask once in the user's language
+  before building and wait for the answer. For example, “网站主要给谁看？是想接海外采购商询盘、服务国内企业、直接卖给消费者，还是主要展示品牌？”
+  If the answer is overseas buyers, read `trade-site-build` on that turn.
+  If asked to skip questions, state an assumption and continue.
+- Use the standard workflow for domestic-only business, retail, brand-only
+  sites and portfolios. Keep narrow edits such as changing a button in scope.
+- For an existing export site's search visibility, GSC analysis, content or
+  inquiry performance, read `trade-site-ops`. After an export site goes live,
+  suggest checking indexing and testing the inquiry path. Start operations
+  work only when requested.
+
 ## Visual Direction For New Sites
 
 Decide the look from real references, not from habit. Before writing the theme
