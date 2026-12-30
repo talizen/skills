@@ -161,10 +161,11 @@ Private And Temporary Files
 - A private file has an id and no public URL. A Func checks the visitor and then
   signs a short-lived link; the check is yours, the platform only refuses
   unsigned links. Read the private-files doc in the index before writing it.
-- You cannot turn a chat attachment into a private file: your uploads are public.
-  Ask the user to upload those files privately with the CLI or an MCP client (the
-  doc has the command) and give you the ids; build the page and Func around the
-  ids. Do not upload them publicly "for now".
+- Where private files are available, a chat attachment starts as a local file:
+  only people who can edit the site, and you, can open it. When visitors need it behind a check, publish that
+  attachment as a private file and build the page and Func around the id you get
+  back. Never publish it publicly "for now". If that is refused because private
+  files are not configured, ask the user how to proceed.
 - Keep ids on the server side and never sign an id sent by the browser.
 - Visitors can send private files from the page (recordings, homework, ID
   photos): a Func checks who is asking and creates an upload address
