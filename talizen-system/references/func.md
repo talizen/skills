@@ -155,6 +155,24 @@ Boundaries
   to reach `ctx.assets.upload`, which is only for bytes generated inside Func.
   Never store or return large base64 payloads.
 
+Private And Temporary Files
+
+- A private file has an id and no public URL. A Func checks the visitor and then
+  signs a short-lived link; the check is yours, the platform only refuses
+  unsigned links. Read the private-files doc in the index before writing it.
+- You cannot turn a chat attachment into a private file: your uploads are public.
+  Ask the user to upload those files privately with the CLI or an MCP client (the
+  doc has the command) and give you the ids; build the page and Func around the
+  ids. Do not upload them publicly "for now".
+- Keep ids on the server side and never sign an id sent by the browser.
+- For a file needed once (an export, an input handed to an AI service), give it a
+  lifetime at upload so it does not pile up in the plan's storage. This frees
+  space; it does not hide content, because an opened public URL can outlive the
+  file in CDN cache.
+- If the platform answers that private files are not configured, or does not
+  accept a lifetime, it does not offer that yet. Say so; do not fall back to a
+  public upload.
+
 Timeouts
 
 - `invoke` has a short default timeout; bounded long work needs an explicit

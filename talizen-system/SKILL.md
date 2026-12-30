@@ -65,6 +65,12 @@ checklist; `## References` maps each topic to its `references/*.md`.
   `public/` (served at the domain root); a project-root `index.html` is NOT
   served. `public/` is versioned site source with a small per-file cap; large
   files go to the CDN via `upload_attachment`.
+- Everything under `public/` and every attachment you upload is readable by
+  anyone with the URL. When only some visitors may open a file (password-protected
+  portfolio, member content, paid download), do not upload it publicly, and never
+  split or encode files into `public/` to hide them: every request loads the
+  site's file list, so hundreds of chunks can take the site down. Use private
+  files; see `references/func.md` "Private And Temporary Files".
 - Do not commit/import local binaries. Use absolute URLs, tiny `data:` URIs, or
   the platform CDN URL from `upload_attachment`.
 - Do not create `*.canvas.ts(x)` unless explicitly asked; they are platform
