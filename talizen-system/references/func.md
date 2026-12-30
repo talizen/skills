@@ -154,6 +154,7 @@ Boundaries
   `talizen/assets`. Do not base64-encode browser files through `invoke()` just
   to reach `ctx.assets.upload`, which is only for bytes generated inside Func.
   Never store or return large base64 payloads.
+  When what visitors send must stay private, use the private flow below instead.
 
 Private And Temporary Files
 
@@ -165,6 +166,12 @@ Private And Temporary Files
   doc has the command) and give you the ids; build the page and Func around the
   ids. Do not upload them publicly "for now".
 - Keep ids on the server side and never sign an id sent by the browser.
+- Visitors can send private files from the page (recordings, homework, ID
+  photos): a Func checks who is asking and creates an upload address
+  (`ctx.files.createUpload`), the browser `PUT`s the file there, and a Func
+  confirms it (`ctx.files.completeUpload`) and stores the id. The id to confirm
+  comes back from the browser, so check it was issued to this visitor. The
+  private-files doc has a complete example. `uploadAsset` is always public.
 - For a file needed once (an export, an input handed to an AI service), give it a
   lifetime at upload so it does not pile up in the plan's storage. This frees
   space; it does not hide content, because an opened public URL can outlive the
